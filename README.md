@@ -12,6 +12,9 @@ Note that no other actions or tools usually required for the library development
 
 ## How to publish?
 
+
+
+
 This guide describes the steps of publishing a library built with Kotlin Multiplatform to the [Maven Central repository](https://central.sonatype.com/). To publish your library, you’ll need to:
 
 * Set up credentials, including an account on Maven Central and a PGP key to use for signing.
